@@ -152,6 +152,7 @@
 
     video.addEventListener("volumechange", updateLabel);
     video.addEventListener("play", updateLabel);
+    video.addEventListener("play", () => video.classList.add("is-started"), { once: true });
     video.addEventListener("pause", updateLabel);
     updateLabel();
   }
